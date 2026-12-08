@@ -2,14 +2,14 @@ name: Cretan
 version: '${version}'
 main: com.isaac.cretan.Cretan
 api-version: '1.21'
-description: The Bow of Destruction - arrows that explode, and a five-blast barrage.
-author: isaac
+description: Crossbow of Destruction with a compact 64-block barrage.
+author: Isaac Ajala
 commands:
   cretan:
-    description: Get a Cretan bow (add "barrage" for the barrage version).
-    usage: /cretan [barrage]
-    permission: cretan.admin
+    description: Gives a Cretan crossbow.
+    usage: /cretan [normal|barrage]
+    permission: cretan.give
 permissions:
-  cretan.admin:
-    description: Get Cretan bows.
+  cretan.give:
+    description: Allows obtaining Cretan crossbows.
     default: op

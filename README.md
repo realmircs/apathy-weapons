@@ -5,10 +5,10 @@ Paper plugins for the Apathy SMP, ported from the Fabric mods.
 | Plugin | Command | What it does |
 |---|---|---|
 | **Lances** 2.0.0 | `/lance single\|barrage [1-36]`, `/lance reload` | Single-use rods. *Lance* calls one strike that digs a deep crater; *Lance Barrage* calls a 64-block storm of bolts and pulses. Settings in `plugins/Lances/config.yml`. |
-| **Pandora** 1.1.0 | `/pandora` | A box that blinds every other player within 64 blocks for 30 s and stops them sprinting. 30 s cooldown. |
-| **Cretan** 1.1.0 | `/cretan [barrage]` | Bow of Destruction: arrows explode where they land. Barrage (or crouching on release) adds four more blasts along the arrow's path. |
+| **Pandora** 2.0.0 | `/pandora [I\|II\|III\|IV] [count]` | Four single-use trapped chests. Place one; when anyone opens it, it vanishes and every other player within 256 blocks gets its effect (I: Blindness 10 min, II: Slowness II 15 s, III: Poison 7 s, IV: Mining Fatigue 20 s). The placer is immune. Mining it gives it back. |
+| **Cretan** 1.5.1 | `/cretan [normal\|barrage]` | Crossbow of Destruction. Cretan: one explosive bolt, breaks after 2 shots. Cretan Barrage: rings of power-8 blasts out to 64 blocks, breaks after 1 shot. |
 
-Permissions: `lances.admin`, `pandora.admin`, `cretan.admin` (op by default) for the give commands. Using the items needs no permission.
+Permissions: `lances.admin`, `pandora.admin`, `cretan.give` (op by default) for the give commands. Using the items needs no permission.
 
 ## Builds for both server versions
 Built against the Paper **1.21.11** API with Java 21, so the same jars load on 1.21.11 and on 26.x (tested on Paper 26.3).

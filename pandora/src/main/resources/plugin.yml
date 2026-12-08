@@ -2,14 +2,14 @@ name: Pandora
 version: '${version}'
 main: com.isaac.pandora.Pandora
 api-version: '1.21'
-description: A box that blinds nearby players and stops them sprinting.
-author: isaac
+description: Four single-use Pandora chests. Place one; whoever opens it hits every other player within 256 blocks.
+author: Isaac Ajala
 commands:
   pandora:
-    description: Get a Pandora box.
-    usage: /pandora
+    description: Get Pandora chests.
+    usage: /pandora [I|II|III|IV] [count 1-64]
     permission: pandora.admin
 permissions:
   pandora.admin:
-    description: Get Pandora boxes.
+    description: Get Pandora chests.
     default: op
