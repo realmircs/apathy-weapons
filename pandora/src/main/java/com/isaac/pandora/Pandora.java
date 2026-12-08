@@ -110,12 +110,20 @@ public final class Pandora extends JavaPlugin implements Listener {
             sender.sendMessage("Only players can be given Pandora.");
             return true;
         }
+        if (args.length >= 1 && args[0].equalsIgnoreCase("all")) {
+            for (int m = 1; m <= 4; m++) {
+                for (ItemStack left : p.getInventory().addItem(box(m)).values()) {
+                    p.getWorld().dropItem(p.getLocation(), left);
+                }
+            }
+            return true;
+        }
         int mode = 1;
         int count = 1;
         if (args.length >= 1) {
             mode = parseMode(args[0]);
             if (mode == 0) {
-                p.sendMessage(Component.text("/pandora [I|II|III|IV] [count 1-64]", NamedTextColor.GOLD));
+                p.sendMessage(Component.text("/pandora [I|II|III|IV] [count 1-64]   /pandora all", NamedTextColor.GOLD));
                 return true;
             }
         }
@@ -151,7 +159,7 @@ public final class Pandora extends JavaPlugin implements Listener {
     @Override
     public List<String> onTabComplete(CommandSender sender, Command command, String alias, String[] args) {
         if (args.length == 1) {
-            return List.of("I", "II", "III", "IV").stream().filter(s -> s.toLowerCase(Locale.ROOT).startsWith(args[0].toLowerCase(Locale.ROOT))).toList();
+            return List.of("all", "I", "II", "III", "IV").stream().filter(s -> s.toLowerCase(Locale.ROOT).startsWith(args[0].toLowerCase(Locale.ROOT))).toList();
         }
         return List.of();
     }

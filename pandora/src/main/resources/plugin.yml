@@ -7,7 +7,7 @@ author: Isaac Ajala
 commands:
   pandora:
     description: Get Pandora chests.
-    usage: /pandora [I|II|III|IV] [count 1-64]
+    usage: /pandora [I|II|III|IV|all] [count 1-64]
     permission: pandora.admin
 permissions:
   pandora.admin:
