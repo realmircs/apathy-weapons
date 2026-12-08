@@ -1,0 +1,28 @@
+# Lances settings. Change, then /lance reload. A bad value keeps the previous settings.
+# Times are in ticks (20 = 1 second). Distances in blocks.
+
+targetingRange: 256          # how far you can aim (only through loaded chunks)
+cooldownTicks: 20            # wait between two uses
+maxActiveStrikes: 4          # strikes running at once on the whole server
+destroyBlocks: true          # false = strikes hurt but never change the terrain
+
+# Lance (single strike)
+singleDelayTicks: 20         # warning sparks before the strike
+singleRadius: 6              # damage radius
+singleDamage: 48             # explosion damage (armour and Blast Protection reduce it)
+singleCraterDepth: 64        # how deep the crater digs
+singleCraterTopRadius: 6
+singleCraterBottomRadius: 2
+craterLayersPerTick: 4       # digging speed
+
+# Lance Barrage (storm)
+barrageDelayTicks: 20
+barrageBuildStepTicks: 6
+barrageRadius: 64            # storm radius
+barrageHalfHeight: 48        # damage reaches this far above and below the centre
+barrageDamage: 16            # damage of each pulse
+barragePulses: 7
+pulseIntervalTicks: 20
+scatteredBolts: 160          # bolts across the storm area
+boltsPerTick: 2
+barrageExplosionPower: 4.5   # terrain blast at each bolt (no damage)

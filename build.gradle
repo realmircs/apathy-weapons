@@ -1,0 +1,25 @@
+// Paper plugins for the Apathy SMP. Built against the 1.21.11 Paper API (Java 21),
+// so one jar loads on 1.21.11 and on 26.x servers.
+subprojects {
+    apply plugin: 'java'
+    group = 'com.isaac'
+    repositories {
+        mavenCentral()
+        maven { url = 'https://repo.papermc.io/repository/maven-public/' }
+    }
+    dependencies {
+        compileOnly 'io.papermc.paper:paper-api:1.21.11-R0.1-SNAPSHOT'
+    }
+    tasks.withType(JavaCompile).configureEach {
+        options.release = 21
+        options.encoding = 'UTF-8'
+    }
+    // each plugin sets its own version in <plugin>/build.gradle, read after that file ran
+    afterEvaluate {
+        processResources {
+            inputs.property('version', project.version)
+            filesMatching('plugin.yml') { expand(version: project.version) }
+        }
+        jar { archiveFileName = "${project.name.capitalize()}-${project.version}.jar" }
+    }
+}

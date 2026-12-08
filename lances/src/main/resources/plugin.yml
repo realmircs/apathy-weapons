@@ -1,0 +1,16 @@
+name: Lances
+version: '${version}'
+main: com.isaac.lances.Lances
+api-version: '1.21'
+description: Single-use rods that call strikes from the sky (Lance and Lance Barrage).
+author: isaac
+commands:
+  lance:
+    description: Get Lances or reload the settings.
+    usage: /lance single|barrage [count] | /lance reload
+    aliases: [lances, skyrod]
+    permission: lances.admin
+permissions:
+  lances.admin:
+    description: Give Lances and reload the settings.
+    default: op

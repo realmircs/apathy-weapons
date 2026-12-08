@@ -1,0 +1,15 @@
+name: Pandora
+version: '${version}'
+main: com.isaac.pandora.Pandora
+api-version: '1.21'
+description: A box that blinds nearby players and stops them sprinting.
+author: isaac
+commands:
+  pandora:
+    description: Get a Pandora box.
+    usage: /pandora
+    permission: pandora.admin
+permissions:
+  pandora.admin:
+    description: Get Pandora boxes.
+    default: op

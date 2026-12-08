@@ -1,0 +1,15 @@
+name: Cretan
+version: '${version}'
+main: com.isaac.cretan.Cretan
+api-version: '1.21'
+description: The Bow of Destruction - arrows that explode, and a five-blast barrage.
+author: isaac
+commands:
+  cretan:
+    description: Get a Cretan bow (add "barrage" for the barrage version).
+    usage: /cretan [barrage]
+    permission: cretan.admin
+permissions:
+  cretan.admin:
+    description: Get Cretan bows.
+    default: op

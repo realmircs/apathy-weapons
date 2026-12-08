@@ -1,0 +1,2 @@
+rootProject.name = 'apathy-weapons'
+include 'lances', 'pandora', 'cretan'
